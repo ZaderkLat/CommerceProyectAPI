@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "commerceAPI", "commerceAPI.csproj", "{858EF0D0-1DF0-4BFA-A70E-2FFE619E485A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{858EF0D0-1DF0-4BFA-A70E-2FFE619E485A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{858EF0D0-1DF0-4BFA-A70E-2FFE619E485A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{858EF0D0-1DF0-4BFA-A70E-2FFE619E485A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{858EF0D0-1DF0-4BFA-A70E-2FFE619E485A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C48C7D9-F283-4634-99C7-7E1AFCE1F38C}
+	EndGlobalSection
+EndGlobal
